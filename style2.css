@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Aclonica&display=swap');
+.m-f{
+     font-family: "Aclonica", sans-serif;
+     
+  
+}
+body{
+    background-image: url(img2.avif);
+    background-size: cover;
+    background-attachment: fixed;
+    position:relative;
+}
+
+main{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+
+}
+.container{
+    width:70%;
+    margin:0,auto;
+    text-align: center;
+}
+.header{
+    height:100vh;
+    color:#fff;
+    text-align: center;
+    padding-left: 325px;
+}
+.header-content{
+    padding-top:40vh;
+    padding-left: 40px;
+    
+
+    
+}
+
+
+.header-content h1{
+    font-size:42px;
+}
+.header-content h2 span{
+    color:rgb(67, 212, 248);
+    line-height: 100px;
+}
+
+.btn{
+    background-color: transparent;
+    border:3px solid #fff;
+    padding:15px 35px;
+    font-weight:bolder;
+    text-decoration: none;
+    color:#fff;
+    margin-right:15px;
+    transition: all 400ms ease-in-out;
+
+}
+.btn-fill{
+    background-color: #fff;
+    color:#000000;
+}
+
+.btn-fill:hover{
+    background-color:aqua;
+    border-color: transparent;
+}
+
+.btn-trans:hover{
+    background-color: aqua;
+}
+.intro{
+    height:50vh;
+    background-color: white;
+    padding:15vh 0;
+}
+.into-content{
+    height:50vh;
+    display:flex;
+    flex-wrap:wrap;
+}
+.into-content div{
+    width:50%;
+}
+.into-img {
+  text-align: right;
+
+}
+
+.into-img img {
+  width: 300px;
+  border-radius: 0;
+  padding-right:40px;
+  padding-top:55px;
+}
+
+.intro-text p{
+    text-align:justify;
+}
